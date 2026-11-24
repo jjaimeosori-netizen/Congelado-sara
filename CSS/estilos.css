@@ -1,0 +1,103 @@
+
+/* CONFIGURACIÓN GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F3FAFF;
+    color: #073D7A;
+}
+
+/* ENCABEZADO */
+header {
+    background-color: white;
+    text-align: center;
+    padding: 15px 20px;
+    border-bottom: 4px solid #FFD21F;
+}
+
+header img {
+    width: 220px;
+    max-width: 90%;
+    height: auto;
+    display: block;
+    margin: auto;
+}
+
+/* MENÚ DE NAVEGACIÓN */
+nav {
+    background-color: #073D7A;
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    padding: 18px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #FFD21F;
+}
+
+/* CONTENIDO PRINCIPAL */
+main {
+    min-height: 450px;
+    padding: 40px 20px;
+}
+
+.bienvenida {
+    max-width: 950px;
+    margin: auto;
+    text-align: center;
+    background-color: white;
+    padding: 45px 25px;
+    border: 2px solid #00AEEF;
+    border-radius: 18px;
+    box-shadow: 5px 5px 0 #FFD21F;
+}
+
+.bienvenida h2 {
+    color: #073D7A;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.bienvenida p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+/* PIE DE PÁGINA */
+footer {
+    background-color: #073D7A;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    border-top: 4px solid #FFD21F;
+}
+
+/* DISEÑO PARA CELULARES */
+@media (max-width: 600px) {
+
+    nav {
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .bienvenida h2 {
+        font-size: 23px;
+    }
+
+    .bienvenida {
+        padding: 30px 15px;
+    }
+}
