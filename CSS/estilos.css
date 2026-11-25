@@ -1,103 +1,145 @@
 
-/* CONFIGURACIÓN GENERAL */
 * {
-    margin: 0;
-    padding: 0;
     box-sizing: border-box;
 }
 
 body {
+    margin: 0;
     font-family: Arial, sans-serif;
-    background-color: #F3FAFF;
-    color: #073D7A;
+    background-color: #f4f8fc;
+    color: #26364a;
 }
 
-/* ENCABEZADO */
 header {
-    background-color: white;
+    background-color: #07549b;
+    color: white;
     text-align: center;
-    padding: 15px 20px;
-    border-bottom: 4px solid #FFD21F;
+    padding: 25px 15px;
 }
 
 header img {
-    width: 220px;
-    max-width: 90%;
+    width: 150px;
     height: auto;
-    display: block;
-    margin: auto;
 }
 
-/* MENÚ DE NAVEGACIÓN */
+header h1 {
+    color: #ffcc00;
+    margin-bottom: 5px;
+}
+
+header p {
+    margin-top: 5px;
+    font-size: 17px;
+}
+
 nav {
-    background-color: #073D7A;
-    display: flex;
-    justify-content: center;
-    gap: 35px;
-    padding: 18px;
+    background-color: #ffcc00;
+    padding: 16px;
+    text-align: center;
 }
 
 nav a {
-    color: white;
+    color: #06477f;
     text-decoration: none;
     font-weight: bold;
-    transition: 0.3s;
+    margin: 0 25px;
+    font-size: 17px;
 }
 
 nav a:hover {
-    color: #FFD21F;
+    color: white;
 }
 
-/* CONTENIDO PRINCIPAL */
 main {
-    min-height: 450px;
-    padding: 40px 20px;
+    max-width: 1400px;
+    margin: 35px auto;
+    padding: 20px;
 }
 
-.bienvenida {
-    max-width: 950px;
-    margin: auto;
+main h2 {
+    color: #07549b;
     text-align: center;
-    background-color: white;
-    padding: 45px 25px;
-    border: 2px solid #00AEEF;
-    border-radius: 18px;
-    box-shadow: 5px 5px 0 #FFD21F;
+    font-size: 32px;
 }
 
-.bienvenida h2 {
-    color: #073D7A;
-    font-size: 30px;
-    margin-bottom: 15px;
-}
-
-.bienvenida p {
+main > p {
+    text-align: center;
     font-size: 17px;
-    line-height: 1.6;
+    margin-bottom: 40px;
 }
 
-/* PIE DE PÁGINA */
+section {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
+}
+
+article {
+    background-color: white;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.09);
+    border-bottom: 5px solid #ffcc00;
+    transition: transform 0.3s;
+}
+
+article:hover {
+    transform: translateY(-6px);
+}
+
+article img {
+    width: 100%;
+    height: 190px;
+    object-fit: contain;
+}
+
+article h3 {
+    color: #07549b;
+    font-size: 19px;
+    min-height: 45px;
+}
+
+article p {
+    line-height: 1.5;
+}
+
+button {
+    background-color: #07549b;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #ffcc00;
+    color: #06477f;
+}
+
 footer {
-    background-color: #073D7A;
+    background-color: #07549b;
     color: white;
     text-align: center;
-    padding: 22px;
-    border-top: 4px solid #FFD21F;
+    padding: 25px;
+    margin-top: 50px;
 }
 
-/* DISEÑO PARA CELULARES */
-@media (max-width: 600px) {
+@media (max-width: 1000px) {
+    section {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
 
-    nav {
-        flex-wrap: wrap;
-        gap: 18px;
+@media (max-width: 550px) {
+    section {
+        grid-template-columns: 1fr;
     }
 
-    .bienvenida h2 {
-        font-size: 23px;
-    }
-
-    .bienvenida {
-        padding: 30px 15px;
+    nav a {
+        display: inline-block;
+        margin: 8px;
     }
 }
