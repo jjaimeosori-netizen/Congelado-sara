@@ -68,7 +68,23 @@ productos.forEach(producto => {
             <h3>${producto.nombre}</h3>
             <p>${producto.descripcion}</p>
             <p><strong>Precio:</strong> $${producto.precio.toLocaleString("es-CO")}</p>
-            <button type="button">Seleccionar producto</button>
+            <button type="button" onclick="agregarProducto('${producto.nombre}', ${producto.precio})">
+                Seleccionar producto
+            </button>
         </article>
     `;
 });
+
+function agregarProducto(nombre, precio) {
+    let pedido = JSON.parse(sessionStorage.getItem("pedido")) || [];
+
+    pedido.push({
+        nombre: nombre,
+        precio: precio
+    });
+
+    sessionStorage.setItem("pedido", JSON.stringify(pedido));
+
+    alert("Producto agregado al pedido");
+}
+

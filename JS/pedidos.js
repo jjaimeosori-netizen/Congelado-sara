@@ -1,0 +1,38 @@
+let pedido = JSON.parse(sessionStorage.getItem("pedido")) || [];
+
+function mostrarPedido() {
+    let lista = document.getElementById("lista-pedido");
+    let total = 0;
+
+    lista.innerHTML = "";
+
+    if (pedido.length === 0) {
+        lista.innerHTML = "<p>No hay productos en el pedido.</p>";
+    }
+
+    for (let i = 0; i < pedido.length; i++) {
+        total = total + pedido[i].precio;
+
+        lista.innerHTML += `
+            <p>
+                ${pedido[i].nombre} - $${pedido[i].precio.toLocaleString("es-CO")}
+                <button onclick="eliminarProducto(${i})">Eliminar</button>
+            </p>
+        `;
+    }
+
+    document.getElementById("cantidad").textContent =
+        "Productos seleccionados: " + pedido.length;
+
+    document.getElementById("total").textContent =
+        "Total: $" + total.toLocaleString("es-CO");
+}
+
+function eliminarProducto(indice) {
+    pedido.splice(indice, 1);
+
+    sessionStorage.setItem("pedido", JSON.stringify(pedido));
+    mostrarPedido();
+}
+
+mostrarPedido();
