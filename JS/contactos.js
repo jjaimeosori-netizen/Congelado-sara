@@ -1,6 +1,6 @@
 // Guardo en variables el formulario y busca un elemento por su id
 
-const formulario = document.getElementById("formulario-contacto");
+const formulario = document.getElementById("formulario-contactos");
 const campos = formulario.querySelectorAll("input, textarea");
 const campoTelefono = document.getElementById("telefono");
 const aviso = document.getElementById("aviso");
