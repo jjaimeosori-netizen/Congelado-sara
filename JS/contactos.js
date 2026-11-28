@@ -1,4 +1,4 @@
-// constantes para el formulario y sus campos
+// Guardo en variables el formulario y busca un elemento por su id
 
 const formulario = document.getElementById("formulario-contacto");
 const campos = formulario.querySelectorAll("input, textarea");
@@ -33,7 +33,7 @@ formulario.addEventListener("invalid", function (evento) {
     evento.preventDefault();
     campo.classList.add("campo-vacio");
 
-    // EL AVISO SE MUESTRA SEGÚN EL PRIMER CAMPO CON PROBLEMA
+    // aqui si algun campo esta invalido el navegador te dispara invalid
     if (formulario.querySelector(":invalid") === campo) {
         campo.focus();
 
