@@ -36,3 +36,28 @@ function eliminarProducto(indice) {
 }
 
 mostrarPedido();
+// SIMULACIÓN DE PAGO
+document.getElementById("btn-confirmar").addEventListener("click", function () {
+
+    const metodo = document.getElementById("metodo-pago").value;
+    const mensaje = document.getElementById("mensaje-pago");
+
+    if (pedido.length === 0) {
+        mensaje.textContent = "No tienes productos en tu pedido.";
+        return;
+    }
+
+    if (metodo === "") {
+        mensaje.textContent = "Por favor, selecciona un método de pago.";
+        return;
+    }
+
+    mensaje.textContent =
+        "¡Pedido confirmado! Método de pago: " + metodo +
+        ". Pago simulado exitosamente.";
+
+    pedido = [];
+    sessionStorage.removeItem("pedido");
+
+    mostrarPedido();
+});

@@ -8,11 +8,9 @@
 </head>
 <body>
 
-    <header>
-        <img src="../IMG/logo-sara.png" alt="Logo Congelados Sara">
-        <h1>CONGELADOS SARA</h1>
-        <p>Alimentos de Calidad</p>
-    </header>
+   <header>
+    <img src="../IMG/logo-sara.png" alt="Logo Congelados Sara">
+</header>
 
     
 <nav>
@@ -32,6 +30,21 @@
         <div id="lista-pedido"></div>
 
         <h3 id="total">Total: $0</h3>
+        <section id="seccion-pago">
+    <h3>Método de pago</h3>
+
+    <select id="metodo-pago">
+        <option value="">Selecciona cómo deseas pagar</option>
+        <option value="Nequi">Nequi</option>
+        <option value="Daviplata">Daviplata</option>
+        <option value="Efectivo">Efectivo contra entrega</option>
+        <option value="Tarjeta">Tarjeta (simulación)</option>
+    </select>
+
+    <button id="btn-confirmar">Confirmar pedido</button>
+
+    <p id="mensaje-pago"></p>
+</section>
     </main>
 
     <script src="../JS/pedidos.js"></script>
