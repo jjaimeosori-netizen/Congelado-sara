@@ -4,16 +4,16 @@ function mostrarPedido() {
     let lista = document.getElementById("lista-pedido");
     let total = 0;
 
-    lista.innerHTML = "";
+    lista.innerHTML = ""; //Borra contenido anteriror de lista
 
     if (pedido.length === 0) {
         lista.innerHTML = "<p>No hay productos en el pedido.</p>";
     }
 
-    for (let i = 0; i < pedido.length; i++) {
+    for (let i = 0; i < pedido.length; i++) { //continúa mientras queden productos por revisar.
         total = total + pedido[i].precio;
-
-        lista.innerHTML += `
+//Agrega contenido a lista sin borrar lo que ya se mostró
+        lista.innerHTML += ` 
             <p>
                 ${pedido[i].nombre} - $${pedido[i].precio.toLocaleString("es-CO")}
                 <button onclick="eliminarProducto(${i})">Eliminar</button>
